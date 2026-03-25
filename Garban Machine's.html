@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor Verde</title>
+
+    <style>
+        body {
+            background-color: #e8f5e9;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1b5e20;
+        }
+
+        h3 {
+            color: #2e7d32;
+        }
+
+        input {
+            padding: 8px;
+            border: 1px solid #4caf50;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2e7d32;
+        }
+
+        .resultado {
+            background-color: #c8e6c9;
+            margin: 10px auto;
+            padding: 10px;
+            width: 200px;
+            border-radius: 5px;
+            color: #1b5e20;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Conversor de Bases</h1>
+
+    <h3>Digite um número decimal:</h3>
+    <input id="demo1" type="text" placeholder="Ex: 42">
+    <br><br>
+
+    <button onclick="converter()">Converter</button>
+
+    <h3>Resultados:</h3>
+
+    <p>Octal:</p>
+    <div id="demo2" class="resultado"></div>
+
+    <p>Hexadecimal:</p>
+    <div id="demo3" class="resultado"></div>
+
+    <p>Binário:</p>
+    <div id="demo4" class="resultado"></div>
+
+    <script>
+        function converter() {
+            var decimal = Number(demo1.value);
+
+            demo2.innerHTML = decimal.toString(8);
+            demo3.innerHTML = decimal.toString(16);
+            demo4.innerHTML = decimal.toString(2);
+        }
+    </script>
+
+</body>
+</html>
